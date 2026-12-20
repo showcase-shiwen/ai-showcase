@@ -10,8 +10,21 @@ langchain4j:
       temperature: 0.7 # 是控制大语言模型（LLM）生成文本随机性或创造性的超参数。 它的值越高，模型越随机，越创造性。 范围是0-1
       log-requests: true
       log-responses: true
+    streaming-chat-model:
+      api-key: ${OPEN_API_KEY}
+      model-name: deepseek-v4-flash
+      base-url: https://api.deepseek.com/v1
+      temperature: 0.7 # 是控制大语言模型（LLM）生成文本随机性或创造性的超参数。 它的值越高，模型越随机，越创造性。 范围是0-1
+      log-requests: true
+      log-responses: true
   ollama:
     chat-model:
+      model-name: qwen3.5:4b
+      base-url: http://192.168.1.15:11434
+      temperature: 0.7 # 是控制大语言模型（LLM）生成文本随机性或创造性的超参数。 它的值越高，模型越随机，越创造性。 范围是0-1
+      log-requests: true
+      log-responses: true
+    stream-chat-model:
       model-name: qwen3.5:4b
       base-url: http://192.168.1.15:11434
       temperature: 0.7 # 是控制大语言模型（LLM）生成文本随机性或创造性的超参数。 它的值越高，模型越随机，越创造性。 范围是0-1

@@ -6,7 +6,7 @@ import reactor.core.publisher.Flux;
 
 @AiService(
         wiringMode = AiServiceWiringMode.EXPLICIT, // 手动指定接入模型 手动装配
-//        chatModel = "openAiChatModel" // 指定模型 openAiChatModel
+//        streamingChatModel = "openAiChatModel" // 指定模型 openAiChatModel 这样是不行的
         streamingChatModel = "openAiStreamingChatModel" // 指定模型 ollamaChatModel
 )
 public interface StreamAssistantService {
